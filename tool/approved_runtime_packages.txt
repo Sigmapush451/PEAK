@@ -1,0 +1,27 @@
+# PEAK approved runtime packages (checked by tool/verify_offline.dart, rule R1).
+#
+# Every package compiled into the app (direct or transitive, excluding
+# dev-only tooling) must be listed here with a reason. Adding a line is an
+# explicit approval: check the package's purpose, licence and network
+# behaviour first, and record it in THIRD_PARTY_LICENSES.md.
+#
+# Format: name  # reason
+
+# Direct dependencies
+flutter                   # Flutter framework (BSD-3)
+material_ui               # Material widgets and theming (Flutter team, BSD-3)
+peak_core                 # PEAK's own pure Dart core (local workspace package)
+
+# Transitive dependencies
+characters                # Unicode text handling, used by Flutter (Dart team, BSD-3)
+clock                     # Fakeable time source, used by intl (Dart team, Apache-2.0)
+collection                # Collection utilities (Dart team, BSD-3)
+cupertino_ui              # iOS-style widgets, used by material_ui (Flutter team, BSD-3)
+flutter_localizations     # Built-in UI strings, used by material_ui (Flutter SDK, BSD-3)
+intl                      # Date and number formatting, used by material_ui (Dart team, BSD-3)
+listen                    # Change-notification primitives (Flutter team, BSD-3)
+material_color_utilities  # Material 3 colour algorithms (Google, Apache-2.0)
+meta                      # Static analysis annotations (Dart team, BSD-3)
+path                      # Path string manipulation, used by intl (Dart team, BSD-3)
+sky_engine                # Flutter engine Dart libraries (Flutter SDK, BSD-3)
+vector_math               # Vector and matrix maths, used by Flutter (Flutter team, BSD-3)

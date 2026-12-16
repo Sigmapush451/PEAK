@@ -1,0 +1,33 @@
+name: peak
+description: "PEAK - Private Health & Fitness. Offline-only, on-device health and fitness tracking."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.3
+
+# Pub workspace: one shared resolution and lockfile for the app and its
+# local packages. packages/peak_core is pure Dart (no Flutter, no I/O).
+workspace:
+  - packages/peak_core
+
+# Dependency policy: every package must have a clear purpose, a compatible
+# licence, no network behaviour, and an entry in THIRD_PARTY_LICENSES.md.
+# Ask before adding anything new.
+dependencies:
+  flutter:
+    sdk: flutter
+  # Material Design widgets and theming (official Flutter team, BSD-3).
+  # Material was moved out of the core framework in Flutter 3.47.
+  material_ui: ^1.13.0
+  # PEAK's pure Dart core (local workspace package, packages/peak_core).
+  peak_core: ^0.1.0
+
+dev_dependencies:
+  # Lint rules (official Flutter team, BSD-3).
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

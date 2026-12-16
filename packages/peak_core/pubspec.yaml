@@ -1,0 +1,17 @@
+name: peak_core
+description: "PEAK core: pure Dart domain types and calculations. No Flutter, no I/O, no network."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.14.3
+
+resolution: workspace
+
+# No runtime dependencies, by design. test/architecture_test.dart fails if a
+# `dependencies:` section is added here.
+
+dev_dependencies:
+  # Test runner for `dart test` (Dart team, BSD-3). Dev-only: never part of
+  # the app's runtime dependency graph.
+  test: ^1.32.0
