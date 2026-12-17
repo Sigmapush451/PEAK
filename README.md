@@ -68,7 +68,7 @@ device-level offline test described in
 
 ```
 lib/                  Flutter app (entry point, app shell, themes, features)
-packages/peak_core/   Pure Dart core: domain types and units (calculations from M2)
+packages/peak_core/   Pure Dart core: domain types, units and calculations
 test/                 App, theme, offline-rule and HTTP client guard tests
 tool/                 Offline and privacy checker, approved runtime packages
 docs/                 Architecture, decision records, privacy, test records

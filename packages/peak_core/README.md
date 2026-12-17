@@ -1,7 +1,16 @@
 # peak_core
 
-Pure Dart foundation for PEAK: domain types, units and (from Milestone 2)
-health and fitness calculations.
+Pure Dart foundation for PEAK: domain types, units and health and fitness
+calculations.
+
+Calculations: BMI, waist-to-height ratio, estimated resting energy
+expenditure (REE), pace, speed, distance and time, and a duration display
+formatter.
+
+Units: `Mass` (kg, g, lb, stone, stone + pounds), `Length` (m, cm, km, in,
+ft, feet + inches, miles), `Energy` (kcal, kJ) and `Speed` (m/s, km/h, mph).
+Failure codes and input limits for calculations are in `src/validation.dart`
+(see [ADR 0006](../../docs/adr/0006-m2-calculations.md)).
 
 Rules, enforced by `test/architecture_test.dart`:
 

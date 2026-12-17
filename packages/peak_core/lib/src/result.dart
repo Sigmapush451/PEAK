@@ -1,7 +1,7 @@
 /// An expected, recoverable failure.
 ///
 /// [code] is a stable, machine-readable identifier such as
-/// `validation.out_of_range`. [message] is developer-facing.
+/// `validation.out_of_bounds`. [message] is developer-facing.
 ///
 /// Privacy: neither field may contain personal or health data, because
 /// failures may be logged.

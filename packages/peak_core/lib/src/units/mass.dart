@@ -12,8 +12,23 @@ final class Mass implements Comparable<Mass> {
   factory Mass.pounds(double pounds) =>
       Mass.kilograms(checkQuantity(pounds, 'pounds') * kilogramsPerPound);
 
+  factory Mass.stone(double stone) =>
+      Mass.pounds(checkQuantity(stone, 'stone') * poundsPerStone);
+
+  /// A mass given as stone plus pounds, such as 11 st 4 lb.
+  ///
+  /// Any non-negative values are accepted and added: 1 st 14 lb is the same
+  /// mass as 2 st. The total is worked out in pounds first, so equivalent
+  /// inputs give identical results. Throws [ArgumentError] if either part is
+  /// negative, NaN or infinite.
+  factory Mass.stoneAndPounds(double stone, double pounds) => Mass.pounds(
+    checkQuantity(stone, 'stone') * poundsPerStone +
+        checkQuantity(pounds, 'pounds'),
+  );
+
   /// International avoirdupois pound (exact, by definition).
   static const double kilogramsPerPound = 0.45359237;
+  static const double poundsPerStone = 14;
 
   static final Mass zero = Mass.kilograms(0);
 
@@ -21,6 +36,7 @@ final class Mass implements Comparable<Mass> {
 
   double get inGrams => inKilograms * 1000;
   double get inPounds => inKilograms / kilogramsPerPound;
+  double get inStone => inPounds / poundsPerStone;
 
   Mass operator +(Mass other) =>
       Mass.kilograms(inKilograms + other.inKilograms);

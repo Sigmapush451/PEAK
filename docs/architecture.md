@@ -19,9 +19,9 @@ nothing; the app depends on `peak_core`.
 ## The pure Dart core
 
 `packages/peak_core` holds everything that can be expressed without Flutter
-or I/O: domain types, unit value objects (`Mass`, `Length`, `Energy`),
-`Result`/`Failure` for expected errors, and a `Clock` abstraction. Health and
-fitness calculations will be added here in Milestone 2.
+or I/O: domain types, unit value objects (`Mass`, `Length`, `Energy`,
+`Speed`), `Result`/`Failure` for expected errors, a `Clock` abstraction, and
+the Milestone 2 health and fitness calculations (see ADR 0006).
 
 Rules, enforced by `packages/peak_core/test/architecture_test.dart`:
 
